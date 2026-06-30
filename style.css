@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto Mono', monospace;
+    background: #111;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.outer-dial {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    border: 10px solid #444;
+    border-radius: 50%;
+    background: #222;
+}
+
+.outer-dial::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 2px solid #666;
+    border-radius: 50%;
+}
+
+.center-preview {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hand-container {
+    position: absolute;
+    inset: 0;
+}
+
+.hour-hand,
+.minute-hand,
+.second-hand {
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform: translateX(-50%);
+    transform-origin: bottom center;
+}
+
+.hour-hand {
+    width: 8px;
+    height: 80px;
+    background: #ffffff;
+}
+
+.minute-hand {
+    width: 5px;
+    height: 110px;
+    background: #4fc3f7;
+}
+
+.second-hand {
+    width: 2px;
+    height: 125px;
+    background: #ff5252;
+}
+
+.head {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #ffffff;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.day-name-dial,
+.month-dial,
+.date-dial,
+.year-dial {
+    width: 220px;
+    padding: 20px;
+    background: #1d1d1d;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.ring-back {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #333;
+    margin: 0 auto 15px;
+}
+
+.ring {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: -75px auto 15px;
+}
+
+.day-name-text,
+.month-text,
+.date-text,
+.year-text {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #bbb;
+}
